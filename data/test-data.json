@@ -1,0 +1,25 @@
+{
+  "invalidLogin": {
+    "unknownUsername": "qa_unknown_user",
+    "wrongPassword": "Wrong#Pass123"
+  },
+  "employee": {
+    "firstNamePrefix": "QA",
+    "lastName": "Automation",
+    "middleName": "Tester"
+  },
+  "candidate": {
+    "firstNamePrefix": "QA",
+    "lastName": "Candidate",
+    "emailDomain": "example.com",
+    "invalidEmail": "not-an-email"
+  },
+  "boundaries": {
+    "nameMaxLength": 30,
+    "employeeIdMaxLength": 10,
+    "passwordTooShort": "Ab1"
+  },
+  "search": {
+    "noMatch": "zzzz_no_such_record_qa"
+  }
+}
